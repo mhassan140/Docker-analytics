@@ -1,0 +1,18 @@
+# Data files (Dynamic metrics)
+backend/*.csv
+*.csv
+
+# Python environment & cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
